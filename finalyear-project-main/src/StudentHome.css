@@ -1,0 +1,172 @@
+/* ================= GLOBAL ================= */
+.student-home {
+  min-height: 100vh;
+  background-color: black;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  padding: 20px;
+}
+
+/* ================= TOP BAR ================= */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background-color: #065f46;
+  color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.top-bar h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+/* --- Right Side: Alumni Link + Profile --- */
+.top-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.alumni-link, .digital-assistance {
+  padding: 8px 16px;
+  background-color: #10b981;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.alumni-link:hover, .digital-assistance:hover {
+  background-color: #059669;
+  transform: translateY(-2px);
+}
+
+/* ================= PROFILE ================= */
+.profile-section {
+  position: relative;
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+  background-color: #064e3b;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.avatar:hover {
+  transform: scale(1.05);
+}
+
+.profile-dropdown {
+  position: absolute;
+  right: 0;
+  top: 55px;
+  width: 200px;
+  background-color:black; 
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  z-index: 100;
+}
+
+.profile-dropdown p {
+  margin: 6px 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.profile-dropdown button {
+  width: 100%;
+  margin-top: 8px;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s, opacity 0.2s;
+}
+
+.profile-dropdown button:hover {
+  opacity: 0.9;
+}
+
+.profile-dropdown .logout {
+  background-color: #ef4444;
+  color: white;
+}
+
+/* ================= EVENTS SECTION ================= */
+.events-section {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  color:white;
+}
+
+/* Event Card */
+.event-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  overflow: hidden;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Event Image - ORIGINAL SIZE */
+/* .event-image {
+  width: 100%;
+  height: auto; /* maintain original aspect ratio */
+  /* display: flex;
+  border-bottom: 1px solid #e5e7eb;
+  border-radius: 8px 8px 0 0;
+} */ 
+
+/* Event content */
+.event-card h3 {
+  margin: 10px 0 5px;
+  color: #34495e;
+}
+
+.event-card .date {
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.event-card .desc {
+  font-size: 0.95rem;
+  margin: 10px 0;
+  color: #555;
+}
+
+
+/* ================= RESPONSIVE ================= */
+@media screen and (max-width: 768px) {
+  .top-bar h2 {
+    font-size: 1.5rem;
+  }
+
+  .event-card h4 {
+    font-size: 1.2rem;
+  }
+
+  .event-content {
+    padding: 15px 20px;
+  }
+}

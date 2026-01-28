@@ -1,0 +1,222 @@
+/* ===== GLOBAL PAGE ===== */
+.alumni-home {
+  min-height: 100vh;
+  background: #0f172a;
+  color: #e5e7eb;
+  font-family: "Segoe UI", sans-serif;
+  padding: 20px;
+}
+
+/* ===== TOP BAR ===== */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0b1220;
+  padding: 14px 22px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #1f2937;
+}
+
+.top-bar h2 {
+  color: #22c55e;
+  margin: 0;
+}
+
+/* ===== PROFILE SECTION ===== */
+.profile-section {
+  position: relative;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #22c55e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  cursor: pointer;
+  color: black;
+}
+
+.profile-dropdown {
+  position: absolute;
+  right: 0;
+  top: 50px;
+  background: #0b1220;
+  padding: 10px;
+  border-radius: 8px;
+  width: 160px;
+  border: 1px solid #1f2937;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  z-index: 10;
+}
+
+.profile-dropdown button {
+  width: 100%;
+  margin-top: 6px;
+  padding: 6px;
+  border: none;
+  border-radius: 6px;
+  background: #1f2937;
+  color: #e5e7eb;
+  cursor: pointer;
+}
+
+.profile-dropdown .logout {
+  background: #dc2626;
+  color: white;
+}
+
+/* ===== MAIN LAYOUT ===== */
+.main-layout {
+  display: grid;
+  grid-template-columns: 2.5fr 1fr;
+  gap: 20px;
+}
+
+/* ===== FEED SECTION ===== */
+.feed-section {
+  background: #0b1220;
+  padding: 18px;
+  border-radius: 14px;
+  border: 1px solid #1f2937;
+}
+
+.section-title {
+  margin-bottom: 15px;
+  color: #22c55e;
+}
+
+.no-events {
+  color: #94a3b8;
+}
+
+/* ===== EVENT CARDS ===== */
+.events-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.event-card {
+  background: #0b1220;
+  border: 1px solid #1f2937;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.6);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.75);
+}
+
+/* ===== FLEX LAYOUT (TEXT LEFT — IMAGE RIGHT) ===== */
+.event-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 22px;
+}
+
+/* ===== LEFT TEXT CONTENT (NO WHITE BG) ===== */
+.event-content {
+  flex: 1;
+  background:white; /* Ensures no white box */
+  color: black;
+}
+
+.event-content h4 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  color: #60a5fa;
+}
+
+.date {
+  font-size: 13px;
+  color: #94a3b8;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.event-content p {
+  color:black;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* ===== RIGHT IMAGE (ORIGINAL SIZE) ===== */
+.event-image-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.event-image {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  border-radius: 14px;
+  object-fit: contain;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sidebar-card {
+  background: #0b1220;
+  padding: 18px;
+  border-radius: 14px;
+  border: 1px solid #1f2937;
+}
+
+.sidebar-btn {
+  width: 100%;
+  background: transparent;
+  border: 2px solid #22c55e;
+  color: #22c55e;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 12px;
+}
+
+.sidebar-btn:hover {
+  background: #22c55e;
+  color: black;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .main-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    order: -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .event-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .event-image-wrapper {
+    margin-top: 15px;
+  }
+}

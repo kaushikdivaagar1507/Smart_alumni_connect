@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.login-page {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(to right, #9fa4a7, #d7dde1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* Main Card */
+.login-card {
+  width: 75%;
+  height: 420px;
+  background: #3f4447;
+  border-radius: 12px;
+  display: flex;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+/* Left */
+.login-left {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-left h1 {
+  color: white;
+  font-size: 42px;
+  letter-spacing: 2px;
+}
+
+/* Right */
+.login-right {
+  width: 300px;
+  background: #e6e6e6;
+  border-radius: 10px;
+  margin: auto 40px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-right label {
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.login-right input {
+  height: 32px;
+  border-radius: 20px;
+  border: none;
+  padding: 0 12px;
+  margin-top: 5px;
+  outline: none;
+}
+
+/* Forgot password */
+.forgot {
+  font-size: 11px;
+  margin: 6px 0;
+  cursor: pointer;
+}
+
+/* Login button */
+.login-btn {
+  background: #5dbbff;
+  border: none;
+  border-radius: 20px;
+  padding: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+/* OR divider */
+.or {
+  text-align: center;
+  font-size: 12px;
+  margin: 10px 0;
+}
+
+/* Signup button */
+.signup-btn {
+  background: #3f4447;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* Admin Button */
+.admin-btn {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background: #5dbbff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  cursor: pointer;
+}
+/* =========================
+   MOBILE RESPONSIVE DESIGN
+   ========================= */
+@media (max-width: 768px) {
+
+  .login-card {
+    flex-direction: column;
+    width: 90%;
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .login-left {
+    height: 80px;
+  }
+
+  .login-left h1 {
+    font-size: 28px;
+  }
+
+  .login-right {
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  .admin-btn {
+    position: static;
+    margin-top: 15px;
+  }
+}
+

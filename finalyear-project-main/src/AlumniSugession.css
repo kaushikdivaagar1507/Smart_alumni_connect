@@ -1,0 +1,134 @@
+.alumni-suggestions-page {
+  max-width: 900px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+  padding: 0 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.alumni-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.alumni-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.alumni-card h3 {
+  margin: 10px 0 5px;
+}
+
+.alumni-card p {
+  font-size: 0.9rem;
+  margin: 5px 0;
+}
+
+.alumni-card button {
+  padding: 8px 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #059669;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.alumni-card button:hover {
+  background: #047857;
+}
+
+.alumni-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 600px;
+  position: relative;
+  overflow-y: auto;
+  max-height: 90vh;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.modal-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.modal-content p {
+  margin: 8px 0;
+}
+
+
+
+/* Modal Image */
+.modal-image {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+/* 🔗 Connect Button — Mobile Dark Style */
+.connect-btn {
+  display: inline-block;
+  margin: 12px 0 15px;
+  padding: 10px 16px;
+  background: #3a3b3c;
+  color: #e4e6eb;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 600;
+  text-align: center;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.connect-btn:hover {
+  background: #4e4f50;
+  transform: scale(1.03);
+}

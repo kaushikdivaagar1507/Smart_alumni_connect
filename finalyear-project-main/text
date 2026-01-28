@@ -1,0 +1,5 @@
+run ml model = uvicorn app:app --reload --port 8000
+
+front end = npm start 
+backend = node server.js
+    

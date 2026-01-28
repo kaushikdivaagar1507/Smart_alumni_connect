@@ -1,0 +1,123 @@
+/* Page wrapper */
+.pending-resumes-page {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page title */
+.pending-resumes-page h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #1f2937;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 10px;
+}
+
+/* Table styling */
+.pending-resumes-page table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+/* Table header */
+.pending-resumes-page thead {
+  background-color: #f3f4f6;
+}
+
+.pending-resumes-page th {
+  text-align: left;
+  padding: 14px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  border-bottom: 1px solid #d1d5db;
+}
+
+/* Table body */
+.pending-resumes-page td {
+  padding: 14px 12px;
+  font-size: 14px;
+  color: #1f2937;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: middle;
+}
+
+/* Zebra striping */
+.pending-resumes-page tbody tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+/* Hover effect */
+.pending-resumes-page tbody tr:hover {
+  background-color: #eef2ff;
+}
+
+/* Resume link */
+.pending-resumes-page a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.pending-resumes-page a:hover {
+  text-decoration: underline;
+}
+
+/* Action buttons */
+.pending-resumes-page button {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Approve button */
+.pending-resumes-page button.approve {
+  background-color: #16a34a;
+  color: white;
+  margin-right: 8px;
+}
+
+.pending-resumes-page button.approve:hover {
+  background-color: #15803d;
+}
+
+/* Reject button */
+.pending-resumes-page button.reject {
+  background-color: #dc2626;
+  color: white;
+}
+
+.pending-resumes-page button.reject:hover {
+  background-color: #b91c1c;
+}
+
+/* Approved text */
+.pending-resumes-page .approved {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+/* Rejected text */
+.pending-resumes-page .rejected {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* Empty state */
+.pending-resumes-page p {
+  text-align: center;
+  font-size: 15px;
+  color: #6b7280;
+  margin-top: 40px;
+}
